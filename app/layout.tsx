@@ -27,7 +27,15 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body>
+        <nav style={{ padding: "10px", backgroundColor: "#eee" }}>
+          <a href="/" style={{ marginRight: "10px" }}>Home</a>
+          <a href="/about" style={{ marginRight: "10px" }}>About</a>
+          <a href="/projects" style={{ marginRight: "10px" }}>Projects</a>
+          <a href="/contact">Contact</a>
+        </nav>
+        {children}
+      </body>
     </html>
   );
 }
